@@ -18,3 +18,7 @@ sounds/motor.mp3
 
 # Erzeugte Figurenbilder in voller Größe (verkleinerte Kopien liegen in figures/)
 _neu/
+
+# Andere Projekte und Vorlagen, die nur auf dem Rechner liegen
+/Lasse/
+figures/veysel-hitman.jpg
