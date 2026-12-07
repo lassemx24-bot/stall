@@ -22,3 +22,8 @@ _neu/
 # Andere Projekte und Vorlagen, die nur auf dem Rechner liegen
 /Lasse/
 figures/veysel-hitman.jpg
+
+# Handschrift-Projekt: eigene Schriftproben und daraus erzeugte Bilder bleiben privat auf dem Rechner
+handschrift/proben/
+handschrift/ausschnitte/
+handschrift/ausgabe/
