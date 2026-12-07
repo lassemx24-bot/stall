@@ -1,0 +1,32 @@
+# Einstellungen für den Handschrift-Generator.
+# Ändern: einfach die Zahl oder das Wort hinter dem Doppelpunkt ersetzen und speichern.
+# Alles hinter einem # ist nur Erklärung.
+
+schrift:
+  groesse: 1.0          # 1.0 = so groß wie in der Probe, 2.0 = doppelt so groß
+  zeichenabstand: 4     # Abstand zwischen zwei Buchstaben (in Pixeln der Probe)
+  wortabstand: 24       # Breite eines Leerzeichens (in Pixeln der Probe)
+
+schwankung:             # zufällige Unregelmäßigkeiten, damit es echt aussieht
+  staerke: 1.0          # Gesamtregler: 0 = keine Schwankung, 1 = normal, 2 = doppelt
+  groesse: 0.06         # Größe jedes Zeichens: bis zu ± 6 %
+  neigung: 3            # Neigung jedes Zeichens: bis zu ± 3 Grad
+  abstand: 2            # Abstand zwischen Zeichen: bis zu ± 2 Pixel
+  zeilenhoehe: 3        # Zeile wandert langsam auf und ab: bis zu ± 3 Pixel
+  hoehe_einzeln: 1      # einzelne Zeichen sitzen bis zu ± 1 Pixel höher/tiefer
+
+stift:
+  farbe: "#1b2a5c"      # Stiftfarbe als Farbcode, z. B. "#000000" schwarz, "#1b2a5c" dunkelblau
+
+zufall:
+  startwert:            # leer = jedes Mal anders; eine Zahl (z. B. 42) = immer gleiches Ergebnis
+
+fehlende_zeichen: abbrechen   # abbrechen = nichts erzeugen und melden; luecke = Lücke lassen und melden
+
+# ---- Ab Teil 2 (noch nicht benutzt) ----
+seite:
+  format: A4            # Seitengröße
+  rand_mm: 20           # Rand rundherum
+  zeilenabstand: 1.0    # 1.0 = normal, 1.5 = anderthalbfach
+  hintergrund: weiss    # weiss, liniert oder kariert
+  dpi: 150              # Auflösung der Seiten-PNGs

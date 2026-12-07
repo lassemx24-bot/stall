@@ -1,0 +1,77 @@
+{
+  "bild": "proben/handschrift_01.jpg",
+  "hinweis": "Plan zum Ausschneiden von Probe 1. Jede Zeile des Blatts: welche Zeichen in welcher Reihenfolge stehen. Leerzeichen trennen die Zeichen.",
+  "zeilen": [
+    {
+      "oben": 120,
+      "unten": 213,
+      "zeichen": "A A A B B B C C C D D D E E E F F F G G G H H H I I I J J J K K K L L L M M M"
+    },
+    {
+      "oben": 213,
+      "unten": 300,
+      "zeichen": "N N N O O O P P P Q Q Q R R R S S S T T T U U U V V V W W W X X X Y Y Y Z Z Z"
+    },
+    {
+      "oben": 300,
+      "unten": 388,
+      "zeichen": "a a a b b b c c c d d d e e e f f f g g g h h h i i i j j j k k k l l l m m m n n n o o o p p p q q q"
+    },
+    {
+      "oben": 388,
+      "unten": 462,
+      "zeichen": "r r r s s s t t t u u u v v v w w w 1 2 3 4 5 6 7 8 9 1 0 ! ! ! ? ? ? . . . , , , ; ; ;"
+    },
+    {
+      "oben": 462,
+      "unten": 600,
+      "zeichen": "„ “ ( ) ( ) z z z y y y x x x Ä ä ü Ü ö Ö : : : - - -"
+    }
+  ],
+  "trennen": [
+    {
+      "hinweis": "erstes A und erstes N berühren sich",
+      "strich_bei": [
+        60,
+        200
+      ],
+      "waagerecht_bei_y": 213
+    },
+    {
+      "hinweis": "zweites und drittes f berühren sich",
+      "strich_bei": [
+        820,
+        345
+      ],
+      "senkrecht_bei_x": 815
+    }
+  ],
+  "unterlaengen": "gjpqyQ,;()„",
+  "zusammenfassen": [
+    [
+      [
+        2508,
+        187
+      ],
+      [
+        2546,
+        182
+      ]
+    ],
+    [
+      [
+        1064,
+        507
+      ],
+      [
+        1069,
+        465
+      ],
+      [
+        1097,
+        465
+      ]
+    ]
+  ],
+  "hinweis_zusammenfassen": "Das dritte M besteht aus zwei Strichen. Das Ä mit seinen beiden Punkten (der rechte Punkt steht weit rechts)."
+}

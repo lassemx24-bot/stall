@@ -1,0 +1,4 @@
+# Ausschnitte, die NICHT benutzt werden sollen.
+# Einen Dateinamen pro Zeile eintragen (wie in der Übersicht), z. B.:
+# a_02
+# A_gross_03
